@@ -1,5 +1,5 @@
 # Razak Saleh
-Business Operations Analyst in Singapore
+Analyst in Singapore
 
 I work in operations reporting, dashboards, and UAT. I use advanced Excel and Power BI day to day, and I am building a public portfolio in data and operations.
 
