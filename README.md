@@ -16,6 +16,7 @@ I am learning SQL, Python (pandas), and Power Automate.
 - [Portfolio site](https://razakworkemail.github.io/)
 - [Automatic Signage System](https://github.com/Razakworkemail/Automatic-Signage-System) — repo live; GitHub Pages demo coming
 - [HDB resale dashboard](https://razakworkemail.github.io/hdb/) — live
+- [SG Job Fit Explorer](https://razakworkemail.github.io/sg-job-fit-explorer/) — live ([repo](https://github.com/Razakworkemail/sg-job-fit-explorer))
 - [AI starter kit](https://github.com/Razakworkemail/ai-starter-kit) — instruction files, prompts and skills
 - 3D villa walkthrough — coming soon (built with a collaborator)
 
